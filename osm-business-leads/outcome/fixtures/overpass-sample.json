@@ -1,0 +1,233 @@
+{
+ "version": 0.6,
+ "elements": [
+  {
+   "type": "node",
+   "id": 1180403540,
+   "lat": 38.7536355,
+   "lon": -9.14183,
+   "tags": {
+    "addr:city": "Lisboa",
+    "addr:housenumber": "21 C",
+    "addr:postcode": "1700-231",
+    "addr:street": "Avenida da Igreja",
+    "amenity": "pharmacy",
+    "contact:email": "cartaxo.lsb@farmalink.pt",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Farmácia Cartaxo",
+    "opening_hours": "Mo-Fr 08:00-21:00; Sa 09:00-21:00; Su 09:00-20:00",
+    "phone": "+351 21 849 7958",
+    "website": "https://www.bairrodasaude.pt/",
+    "wheelchair": "yes"
+   }
+  },
+  {
+   "type": "node",
+   "id": 1212671092,
+   "lat": 38.7201833,
+   "lon": -9.1612483,
+   "tags": {
+    "addr:housenumber": "136",
+    "addr:postcode": "1250-257 Santa Isabel",
+    "addr:street": "Rua Silva Carvalho",
+    "amenity": "pharmacy",
+    "contact:email": "farmacia.almeida.lisboa@gmail.com",
+    "contact:phone": "+351 910732722",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Farmácia Almeida",
+    "opening_hours": "Mo-Sa, PH 08:30-20:30; Su off",
+    "operator": "PFCPF Lda",
+    "website": "https://www.farmacialmeida.com"
+   }
+  },
+  {
+   "type": "node",
+   "id": 1213123620,
+   "lat": 38.7352956,
+   "lon": -9.144706,
+   "tags": {
+    "addr:housenumber": "32C",
+    "addr:postcode": "1000-141 Nossa Senhora de Fátima",
+    "addr:street": "Avenida Duque de Ávila",
+    "amenity": "pharmacy",
+    "contact:email": "farmaciaduquedeavila@farmaciaonline.pt",
+    "contact:phone": "+351 213 543 495",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "level": "0",
+    "name": "Farmácia Duque de Ávila",
+    "opening_hours": "Mo-Sa 09:00-18:00; PH 09:00-18:00",
+    "website": "https://afarmaciaonline.pt/"
+   }
+  },
+  {
+   "type": "node",
+   "id": 1240465066,
+   "lat": 38.754155,
+   "lon": -9.1402852,
+   "tags": {
+    "addr:city": "Lisboa",
+    "addr:housenumber": "9-D;9-E",
+    "addr:postcode": "1700-230",
+    "addr:street": "Avenida da Igreja",
+    "amenity": "pharmacy",
+    "contact:email": "zil.lisboa@gmail.com",
+    "contact:phone": "+351 218 491 780",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Farmácia Zil",
+    "opening_hours": "Mo-Su 09:00-20:00",
+    "website": "https://bairrodasaude.pt/",
+    "wheelchair": "limited"
+   }
+  },
+  {
+   "type": "node",
+   "id": 1852999602,
+   "lat": 38.7675578,
+   "lon": -9.0994158,
+   "tags": {
+    "addr:housenumber": "LT 1.15",
+    "addr:postcode": "1990-233",
+    "addr:street": "Avenida Dom João II",
+    "addr:unit": "Loja G220",
+    "amenity": "pharmacy",
+    "contact:email": "f.gareoriente@grupofarmaspot.pt",
+    "contact:facebook": "farmaciagareoriente",
+    "contact:instagram": "farmacia.gareoriente",
+    "contact:phone": "+351 218 963 270;+351 915 700 903",
+    "contact:website": "http://farmaciagareoriente.pai.pt",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "level": "0",
+    "name": "Farmácia Gare do Oriente",
+    "opening_hours": "Mo-Fr 08:00-21:00; Sa,Su,PH 09:00-20:00",
+    "website": "https://grupofarmaspot.pt/farmacia-gare-do-oriente/",
+    "wheelchair": "yes"
+   }
+  },
+  {
+   "type": "node",
+   "id": 4116170589,
+   "lat": 38.7353708,
+   "lon": -9.1482581,
+   "tags": {
+    "addr:city": "Lisboa",
+    "addr:country": "PT",
+    "addr:housenumber": "6",
+    "addr:postcode": "1050-058",
+    "addr:street": "Avenida Conde Valbom",
+    "amenity": "dentist",
+    "email": "geral@clinicacautela.com",
+    "healthcare": "dentist",
+    "internet_access": "wlan",
+    "name": "Clínica Cautela",
+    "opening_hours": "Mo-Fr 10:00-14:00,15:00-19:00",
+    "phone": "+351 218203220",
+    "website": "https://clinicacautela.com/"
+   }
+  },
+  {
+   "type": "node",
+   "id": 489789755,
+   "lat": 38.7482514,
+   "lon": -9.1360807,
+   "tags": {
+    "addr:housenumber": "3-B",
+    "addr:postcode": "1700-307 Alvalade",
+    "addr:street": "Rua Moura Girão",
+    "amenity": "pharmacy",
+    "name": "Farmácia Celta"
+   }
+  },
+  {
+   "type": "node",
+   "id": 1180443566,
+   "lat": 38.713357,
+   "lon": -9.1397945,
+   "tags": {
+    "addr:housenumber": "31",
+    "addr:postcode": "1100-200 Santa Justa",
+    "addr:street": "Praça Dom Pedro IV",
+    "amenity": "pharmacy",
+    "check_date": "2025-09-09",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Farmácia Azevedos",
+    "official_name": "Farmácia Azevedo & Filhos",
+    "opening_hours": "Mo-Fr 08:00-20:00; Sa-Su,PH 10:00-19:00",
+    "website": "https://farmacia-azevedo.pt/",
+    "wheelchair": "no"
+   }
+  },
+  {
+   "type": "node",
+   "id": 1212671088,
+   "lat": 38.7058201,
+   "lon": -9.178362,
+   "tags": {
+    "addr:city": "Alcântara",
+    "addr:housenumber": "30-32b",
+    "addr:postcode": "1300-371",
+    "addr:street": "Rua dos Lusiadas",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Farmácia Alquimista"
+   }
+  },
+  {
+   "type": "node",
+   "id": 1212710170,
+   "lat": 38.7158775,
+   "lon": -9.13275,
+   "tags": {
+    "addr:housenumber": "109",
+    "addr:postcode": "1100-496 Socorro",
+    "addr:street": "Calçada Santo André",
+    "amenity": "pharmacy",
+    "dispensing": "no",
+    "healthcare": "pharmacy",
+    "name": "Farmácia Bastos de Andrade"
+   }
+  },
+  {
+   "type": "node",
+   "id": 1213123611,
+   "lat": 38.7382898,
+   "lon": -9.1466628,
+   "tags": {
+    "addr:city": "Lisboa",
+    "addr:housenumber": "28-A;28B",
+    "addr:postcode": "1050-240",
+    "addr:street": "Avenida Visconde Valmor",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Farmácia Cardote",
+    "official_name": "Farmácia Cardote, Lda."
+   }
+  },
+  {
+   "type": "node",
+   "id": 999000111,
+   "lat": 38.753735500000005,
+   "lon": -9.14183,
+   "tags": {
+    "name": "Farmácia Cartaxo",
+    "amenity": "pharmacy"
+   }
+  },
+  {
+   "type": "node",
+   "id": 999000112,
+   "lat": 38.72,
+   "lon": -9.14,
+   "tags": {
+    "amenity": "dentist"
+   }
+  }
+ ]
+}

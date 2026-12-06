@@ -1,0 +1,62 @@
+name: osm-business-leads
+version: 1.0.0
+category: public-data
+summary: "A deduplicated CSV of businesses of any kind in a city from OpenStreetMap (Overpass): names, coordinates, addresses and, where mapped, phone, website and hours. No API key, open licence, honest coverage numbers."
+featured: false
+tier: useful
+saves: "A paid places API or maps-scraper run for the first pass of a business list. No key and no paid provider."
+insight: "Overpass answers 'every named business of this kind in this city' in one free query, and the ODbL licence lets you keep and share the list with attribution."
+needs:
+  env: []
+  tools: ["python3"]
+tested_with: ["claude-fable-5-2"]
+license: MIT
+rights: "Our own spec and code (TechRealm), MIT."
+status: tested
+proven: true
+public_candidate: true
+keys_required: none
+routes:
+  - id: overpass-public
+    cost: free
+    needs: {env: [], tools: ["python3"]}
+    description: "Nominatim for the area, public Overpass servers for the businesses, cached for a day"
+    note: "tier: free public service; cost: USD 0; shared servers, one area at a time"
+level: L0
+outcome_id: "osm-business-leads"
+outcome: "A CSV of businesses in an area with name, category, contact fields where mapped, address, coordinates, completeness score and OSM link."
+inputs: "see spec/SPEC.md Steps"
+tools: "python3"
+compute: own
+domain_knowledge: "spec/SPEC.md"
+evidence: "examples/ + outcome/EVIDENCE.md"
+compatibility: "macOS and Linux; Python 3.9+"
+paid_required: false
+own_route: overpass-public
+authored_by: agent:packs
+permissions:
+  network: "nominatim.openstreetmap.org, overpass-api.de, maps.mail.ru (Overpass mirror)"
+  paths: "the output file and ~/.cache/osm-business-leads"
+  keys: "none"
+  side_effects: "none"
+checks:
+  - name: clean-merge-normalise-fixture
+    run: "python3 code/check_fixture.py"
+    expect_stdout: "fixture ok: 13 elements -> 11 businesses, duplicate merged, unnamed dropped, phones normalised"
+    expect_exit: 0
+    timeout: 120
+    network: false
+  - name: query-builder-and-kinds
+    run: "python3 -c \"import sys;sys.path.insert(0,'code');import osm_leads as o;q=o.build_query(o.KINDS['cafe'],bbox=[1,2,3,4],limit=5);assert q=='[out:json][timeout:90];(nwr[\\\"amenity\\\"=\\\"cafe\\\"][\\\"name\\\"](1.000000,2.000000,3.000000,4.000000););out center tags 5;',q;assert o.phone('0210 1112222','+351')=='+3512101112222' and o.site('example.com/')=='https://example.com';print(len(o.KINDS),'kinds ok')\""
+    expect_stdout: "32 kinds ok"
+    expect_exit: 0
+    timeout: 120
+    network: false
+  - name: live-small-bbox
+    run: "sh code/check_live.sh"
+    expect_stdout: "live ok: businesses found"
+    expect_exit: 0
+    timeout: 300
+    network: true
+rubric:
+  - "A real city query returns a plausible list with the OpenStreetMap credit line first."

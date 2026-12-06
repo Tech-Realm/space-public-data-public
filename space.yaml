@@ -1,0 +1,9 @@
+id: public-data-public
+title: "Public-data research (public packs)"
+category: data-growth
+category_title: "Data & growth"
+visibility: public-approved
+owner: waleed
+description: "Market and audience research from open and public data: business lists, places and public pages, with licences and privacy rules stated."
+license: MIT
+env: []

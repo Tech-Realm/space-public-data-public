@@ -1,0 +1,114 @@
+{
+  "1.0.0": {
+    "at": "2026-12-06",
+    "cost": {
+      "api_usd": null,
+      "compute_secs_avg": 44.07
+    },
+    "env": "darwin-a8f040c2",
+    "failed": [],
+    "history": [
+      {
+        "at": "2026-12-06T15:21:02",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": false,
+        "route": "overpass-public",
+        "run": "r_574c30e9a0",
+        "secs": 14.6
+      },
+      {
+        "at": "2026-12-06T15:21:10",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": false,
+        "route": "overpass-public",
+        "run": "r_2ed0e59518",
+        "secs": 5.8
+      },
+      {
+        "at": "2026-12-06T15:21:58",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": false,
+        "route": "overpass-public",
+        "run": "r_b7aa9f6a1b",
+        "secs": 31.41
+      },
+      {
+        "at": "2026-12-06T15:22:46",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": false,
+        "route": "overpass-public",
+        "run": "r_c68c3f54f7",
+        "secs": 43.49
+      },
+      {
+        "at": "2026-12-06T15:27:04",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "overpass-public",
+        "run": "r_d8a57b1460",
+        "secs": 70.98
+      },
+      {
+        "at": "2026-12-06T15:27:59",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "overpass-public",
+        "run": "r_0529bec2ee",
+        "secs": 55.51
+      },
+      {
+        "at": "2026-12-06T15:28:12",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "overpass-public",
+        "run": "r_f9367caccd",
+        "secs": 12.2
+      },
+      {
+        "at": "2026-12-06T15:41:57",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "overpass-public",
+        "run": "r_1168b4c009",
+        "secs": 45.36
+      },
+      {
+        "at": "2026-12-06T15:42:44",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "overpass-public",
+        "run": "r_75d31db0f2",
+        "secs": 47.0
+      },
+      {
+        "at": "2026-12-06T15:44:39",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "overpass-public",
+        "run": "r_59106f7814",
+        "secs": 114.39
+      }
+    ],
+    "inputs": "default",
+    "ok": true,
+    "passed": 3,
+    "reliability": {
+      "ok": 6,
+      "total": 10
+    },
+    "route": "overpass-public",
+    "run": "r_59106f7814",
+    "secs": 114.39,
+    "total": 3
+  }
+}
